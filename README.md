@@ -87,7 +87,8 @@ My goal is to become a professional Full Stack Web Developer by building real-wo
 ## 📫 Connect With Me
 
  **GitHub:** https://github.com/itba-rasool 
-     **LinkedIn**:https://www.linkedin.com/in/itba-rasool-2220a8414?utm_source=share_via&utm_content=profile&utm_medium=member_android
+     
+ **LinkedIn**:https://www.linkedin.com/in/itba-rasool-2220a8414?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 **Email**: naheedarshad846@gmail.com
 
